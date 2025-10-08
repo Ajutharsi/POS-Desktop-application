@@ -1,0 +1,1265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\connectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\models\\posmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\models\\posmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\service\\iaddmaindepservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\service\\iaddmaindepservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_application\\services\\salesviewserive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|solutionrelative:pos_application\\services\\salesviewserive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\repositories\\salesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\repositories\\salesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\repositories\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\adddepartment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\adddepartment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\addquantity.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\addquantity.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\addquantityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\addquantityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\viewproductsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\viewproductsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\addproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\addproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\mainwindow_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\mainwindow_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\repositories\\addproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\repositories\\addproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\addmaindepviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\addmaindepviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\service\\iaddprouctservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\service\\iaddprouctservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\repositories\\viewstockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\repositories\\viewstockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_application\\services\\viewproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|solutionrelative:pos_application\\services\\viewproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|solutionrelative:pos_application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\viewmainreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\viewmainreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\viewproducts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\viewproducts.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_application\\services\\addproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|solutionrelative:pos_application\\services\\addproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\iaddproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\iaddproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\addproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\addproduct.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\addproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\addproduct.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\viewpaymentreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\viewpaymentreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\service\\iviewproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\service\\iviewproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\iviewproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\iviewproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\viewproducts.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\viewproducts.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\service\\isalesviewserive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\service\\isalesviewserive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\viewstockviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\viewstockviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\viewstock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\viewstock.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\viewsubdepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\viewsubdepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_application\\services\\viewstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|solutionrelative:pos_application\\services\\viewstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\service\\iviewstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\service\\iviewstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\tables\\tblitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\tables\\tblitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\tables\\tblmaindepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\tables\\tblmaindepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\models\\department_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\models\\department_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\iloginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\iloginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\service\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\service\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\tables\\logintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\tables\\logintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_application\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|solutionrelative:pos_application\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_application\\services\\addmaindepservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D364D0-E61C-4E3D-8E8C-FE0B0CD7A34A}|POS_Application\\POS_Application.csproj|solutionrelative:pos_application\\services\\addmaindepservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\salesviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\salesviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\salesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\salesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\repositories\\addmaindeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\repositories\\addmaindeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\salesoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\salesoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\12f6b365d8f4f1a75f8bc311461672fc14330da8\\POS.ViewModel.SalesViewViewModel.SalesRemove.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\departmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\departmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_dataaccess\\repositories\\addnewdeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{336E130D-77B2-4D97-B3DE-1EF52EC84F5B}|POS_DataAccess\\POS_DataAccess.csproj|solutionrelative:pos_dataaccess\\repositories\\addnewdeprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\iviewsubdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\iviewsubdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\istockviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\istockviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\isalesviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\isalesviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\ipaymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\ipaymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\ipaymenttypeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\ipaymenttypeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\imainwindow_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\imainwindow_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\idepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\idepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\iaddquantityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\iaddquantityviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos_domain\\interfaces\\viewmodel\\iaddmaindepviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD41554-7231-436C-AB3F-B5FA8C137278}|POS_Domain\\POS_Domain.csproj|solutionrelative:pos_domain\\interfaces\\viewmodel\\iaddmaindepviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\department.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\department.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\viewitem.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\viewitem.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\productsoverview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\productsoverview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\payment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\payment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\paymenttype.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\paymenttype.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\salesoverview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\salesoverview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\viewmaindep.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\viewmaindep.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\viewpaymentreport.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\viewpaymentreport.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\viewsubdepartment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\viewsubdepartment.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\viewitemreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\viewitemreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\productsoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\productsoverviewviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\viewmodel\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\viewmodel\\paymentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|c:\\users\\k.tharsika\\source\\repos\\trainingprojects\\pos_system\\pos_system\\pos\\view\\salesoverview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4706CF-038C-42B1-A3D8-02C358666539}|POS\\POS.csproj|solutionrelative:pos\\view\\salesoverview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddDepartment.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddDepartment.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\AddDepartment.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddDepartment.xaml",
+              "RelativeToolTip": "POS\\View\\AddDepartment.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\App.xaml.cs",
+              "RelativeDocumentMoniker": "POS\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\App.xaml.cs",
+              "RelativeToolTip": "POS\\App.xaml.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAAAwFoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConnectionString.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\ConnectionString.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\ConnectionString.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\ConnectionString.cs",
+              "RelativeToolTip": "POS_DataAccess\\ConnectionString.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Repositories\\LoginRepository.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\LoginRepository.cs",
+              "RelativeToolTip": "POS_DataAccess\\Repositories\\LoginRepository.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAArwBUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\SalesRepository.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Repositories\\SalesRepository.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\SalesRepository.cs",
+              "RelativeToolTip": "POS_DataAccess\\Repositories\\SalesRepository.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAswCEAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SalesViewSerive.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\SalesViewSerive.cs",
+              "RelativeDocumentMoniker": "POS_Application\\Services\\SalesViewSerive.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\SalesViewSerive.cs",
+              "RelativeToolTip": "POS_Application\\Services\\SalesViewSerive.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABMAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PosModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Models\\PosModel.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Models\\PosModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Models\\PosModel.cs",
+              "RelativeToolTip": "POS_DataAccess\\Models\\PosModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAddMainDepService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IAddMainDepService.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\Service\\IAddMainDepService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IAddMainDepService.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\Service\\IAddMainDepService.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAA9wBsAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T06:34:47.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddQuantity.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddQuantity.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\AddQuantity.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddQuantity.xaml",
+              "RelativeToolTip": "POS\\View\\AddQuantity.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddQuantityViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\AddQuantityViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\AddQuantityViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\AddQuantityViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\AddQuantityViewModel.cs",
+              "ViewState": "AQIAAB4AAABgy8zMzMwvwC4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ViewProductsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewProductsViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\ViewProductsViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewProductsViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\ViewProductsViewModel.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAqwCEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow_ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\MainWindow_ViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\MainWindow_ViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\MainWindow_ViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\MainWindow_ViewModel.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAlwJYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "addproductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\addproductViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\addproductViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\addproductViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\addproductViewModel.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAqwEAAAABmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddproductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\AddproductRepository.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Repositories\\AddproductRepository.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\AddproductRepository.cs",
+              "RelativeToolTip": "POS_DataAccess\\Repositories\\AddproductRepository.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAiwF4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAUwE8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainView.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\MainView.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\MainView.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\MainView.xaml",
+              "RelativeToolTip": "POS\\View\\MainView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddMainDepViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\AddMainDepViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\AddMainDepViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\AddMainDepViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\AddMainDepViewModel.cs",
+              "ViewState": "AQIAAF8BAAAAdGZmZuYcwJ0BAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Repositories\\DepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\DepartmentRepository.cs",
+              "RelativeToolTip": "POS_DataAccess\\Repositories\\DepartmentRepository.cs",
+              "ViewState": "AQIAAAUAAACAzMzMzMwYwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAddprouctService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IAddprouctService.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\Service\\IAddprouctService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IAddprouctService.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\Service\\IAddprouctService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T05:52:30.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddproductService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\AddproductService.cs",
+              "RelativeDocumentMoniker": "POS_Application\\Services\\AddproductService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\AddproductService.cs",
+              "RelativeToolTip": "POS_Application\\Services\\AddproductService.cs",
+              "ViewState": "AQIAACAAAACAYmZmZuYgwDgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ViewStockRepository.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\ViewStockRepository.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Repositories\\ViewStockRepository.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\ViewStockRepository.cs",
+              "RelativeToolTip": "POS_DataAccess\\Repositories\\ViewStockRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "POS_Application\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "POS_Application\\Services\\DepartmentService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-14T10:33:43.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ViewProducts.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewProducts.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\ViewProducts.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewProducts.xaml",
+              "RelativeToolTip": "POS\\View\\ViewProducts.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ViewProduct.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\ViewProduct.cs",
+              "RelativeDocumentMoniker": "POS_Application\\Services\\ViewProduct.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\ViewProduct.cs",
+              "RelativeToolTip": "POS_Application\\Services\\ViewProduct.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAIwBkAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ViewMainReport.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewMainReport.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\ViewMainReport.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewMainReport.cs",
+              "RelativeToolTip": "POS\\ViewModel\\ViewMainReport.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T10:01:37.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IAddproductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IAddproductViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IAddproductViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IAddproductViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IAddproductViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddProduct.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddProduct.xaml.cs",
+              "RelativeDocumentMoniker": "POS\\View\\AddProduct.xaml.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddProduct.xaml.cs",
+              "RelativeToolTip": "POS\\View\\AddProduct.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAvwB4AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AddProduct.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddProduct.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\AddProduct.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\AddProduct.xaml",
+              "RelativeToolTip": "POS\\View\\AddProduct.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ViewPaymentReports.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewPaymentReports.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\ViewPaymentReports.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewPaymentReports.cs",
+              "RelativeToolTip": "POS\\ViewModel\\ViewPaymentReports.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IViewProductService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IViewProductService.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\Service\\IViewProductService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IViewProductService.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\Service\\IViewProductService.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAAA4AAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IViewProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IViewProductViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IViewProductViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IViewProductViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IViewProductViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ViewProducts.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewProducts.xaml.cs",
+              "RelativeDocumentMoniker": "POS\\View\\ViewProducts.xaml.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewProducts.xaml.cs",
+              "RelativeToolTip": "POS\\View\\ViewProducts.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T03:19:35.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ISalesViewSerive.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\ISalesViewSerive.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\Service\\ISalesViewSerive.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\ISalesViewSerive.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\Service\\ISalesViewSerive.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAgwA4AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MainView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\MainView.xaml.cs",
+              "RelativeDocumentMoniker": "POS\\View\\MainView.xaml.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\MainView.xaml.cs",
+              "RelativeToolTip": "POS\\View\\MainView.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-10T03:20:20.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ViewStockViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewStockViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\ViewStockViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewStockViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\ViewStockViewModel.cs",
+              "ViewState": "AQIAABAAAAAAzszMzIwtwCIAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ViewStock.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewStock.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\ViewStock.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewStock.xaml",
+              "RelativeToolTip": "POS\\View\\ViewStock.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ViewStockService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\ViewStockService.cs",
+              "RelativeDocumentMoniker": "POS_Application\\Services\\ViewStockService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\ViewStockService.cs",
+              "RelativeToolTip": "POS_Application\\Services\\ViewStockService.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IviewStockService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IviewStockService.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\Service\\IviewStockService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\IviewStockService.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\Service\\IviewStockService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T11:17:46.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ViewSubDepartmentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewSubDepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\ViewSubDepartmentViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewSubDepartmentViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\ViewSubDepartmentViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "tblItems.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Tables\\tblItems.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Tables\\tblItems.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Tables\\tblItems.cs",
+              "RelativeToolTip": "POS_DataAccess\\Tables\\tblItems.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T10:36:31.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "tblMainDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Tables\\tblMainDepartment.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Tables\\tblMainDepartment.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Tables\\tblMainDepartment.cs",
+              "RelativeToolTip": "POS_DataAccess\\Tables\\tblMainDepartment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T10:36:42.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Department_Model.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Models\\Department_Model.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Models\\Department_Model.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Models\\Department_Model.cs",
+              "RelativeToolTip": "POS_DataAccess\\Models\\Department_Model.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-09T10:30:33.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Logintable.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Tables\\Logintable.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Tables\\Logintable.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Tables\\Logintable.cs",
+              "RelativeToolTip": "POS_DataAccess\\Tables\\Logintable.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAABYPQ8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "POS\\View\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Login.xaml.cs",
+              "RelativeToolTip": "POS\\View\\Login.xaml.cs",
+              "ViewState": "AQIAAA4AAACAMTMzMzMLwBsAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Login.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\Login.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Login.xaml",
+              "RelativeToolTip": "POS\\View\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ILoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\ILoginViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\ILoginViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\ILoginViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\ILoginViewModel.cs",
+              "ViewState": "AQIAAAEAAAB4ZmZmZmYkwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\ILoginService.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\Service\\ILoginService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\Service\\ILoginService.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\Service\\ILoginService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\LoginService.cs",
+              "RelativeDocumentMoniker": "POS_Application\\Services\\LoginService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\LoginService.cs",
+              "RelativeToolTip": "POS_Application\\Services\\LoginService.cs",
+              "ViewState": "AQIAAAUAAAAAIjMzM7MSwA4AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AddMainDepService.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\AddMainDepService.cs",
+              "RelativeDocumentMoniker": "POS_Application\\Services\\AddMainDepService.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Application\\Services\\AddMainDepService.cs",
+              "RelativeToolTip": "POS_Application\\Services\\AddMainDepService.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAABwPSYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IDepartmentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IDepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IDepartmentViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IDepartmentViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IDepartmentViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SalesViewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\SalesViewViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\SalesViewViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\SalesViewViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\SalesViewViewModel.cs",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAIwFoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ViewItem.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewItem.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\ViewItem.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewItem.xaml",
+              "RelativeToolTip": "POS\\View\\ViewItem.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\App.xaml",
+              "RelativeDocumentMoniker": "POS\\App.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\App.xaml",
+              "RelativeToolTip": "POS\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ViewItemReport.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewItemReport.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\ViewItemReport.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ViewItemReport.cs",
+              "RelativeToolTip": "POS\\ViewModel\\ViewItemReport.cs",
+              "ViewState": "AQIAAA0AAADAl5mZmRkWwCMAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ProductsOverViewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ProductsOverViewViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\ProductsOverViewViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\ProductsOverViewViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\ProductsOverViewViewModel.cs",
+              "ViewState": "AQIAAAMAAACAAAAAAAAIwCcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:04.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ProductsOverview.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ProductsOverview.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\ProductsOverview.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ProductsOverview.xaml",
+              "RelativeToolTip": "POS\\View\\ProductsOverview.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Salesview.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Salesview.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\Salesview.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Salesview.xaml",
+              "RelativeToolTip": "POS\\View\\Salesview.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:04.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "SalesOverViewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\SalesOverViewViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\SalesOverViewViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\SalesOverViewViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\SalesOverViewViewModel.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAACcAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "AddMainDepRepository.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\AddMainDepRepository.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Repositories\\AddMainDepRepository.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\AddMainDepRepository.cs",
+              "RelativeToolTip": "POS_DataAccess\\Repositories\\AddMainDepRepository.cs",
+              "ViewState": "AQIAAFkAAACAopmZmRkpwGcAAABwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "POS.ViewModel.SalesViewViewModel.SalesRemove.g.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\12f6b365d8f4f1a75f8bc311461672fc14330da8\\POS.ViewModel.SalesViewViewModel.SalesRemove.g.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\12f6b365d8f4f1a75f8bc311461672fc14330da8\\POS.ViewModel.SalesViewViewModel.SalesRemove.g.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\12f6b365d8f4f1a75f8bc311461672fc14330da8\\POS.ViewModel.SalesViewViewModel.SalesRemove.g.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\12f6b365d8f4f1a75f8bc311461672fc14330da8\\POS.ViewModel.SalesViewViewModel.SalesRemove.g.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-23T04:33:04.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "PaymentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\PaymentViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\PaymentViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\PaymentViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\PaymentViewModel.cs",
+              "ViewState": "AQIAAB4AAAAA8P//////vxoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "SalesOverView.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\SalesOverView.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\SalesOverView.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\SalesOverView.xaml",
+              "RelativeToolTip": "POS\\View\\SalesOverView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AddNewDepRepository.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\AddNewDepRepository.cs",
+              "RelativeDocumentMoniker": "POS_DataAccess\\Repositories\\AddNewDepRepository.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_DataAccess\\Repositories\\AddNewDepRepository.cs",
+              "RelativeToolTip": "POS_DataAccess\\Repositories\\AddNewDepRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DepartmentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\DepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\ViewModel\\DepartmentViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\ViewModel\\DepartmentViewModel.cs",
+              "RelativeToolTip": "POS\\ViewModel\\DepartmentViewModel.cs",
+              "ViewState": "AQIAAIMAAAAAl5mZmRkowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IAddMainDepViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IAddMainDepViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IAddMainDepViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IAddMainDepViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IAddMainDepViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IPaymentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IPaymentViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IPaymentViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IPaymentViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IPaymentViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IAddQuantityViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IAddQuantityViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IAddQuantityViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IAddQuantityViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IAddQuantityViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IstockViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IstockViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IstockViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IstockViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IstockViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IViewSubDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IViewSubDepartment.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IViewSubDepartment.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IViewSubDepartment.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IViewSubDepartment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ISalesViewViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\ISalesViewViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\ISalesViewViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\ISalesViewViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\ISalesViewViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IPaymentTypeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IPaymentTypeViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IPaymentTypeViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IPaymentTypeViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IPaymentTypeViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IMainWindow_ViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IMainWindow_ViewModel.cs",
+              "RelativeDocumentMoniker": "POS_Domain\\Interfaces\\ViewModel\\IMainWindow_ViewModel.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS_Domain\\Interfaces\\ViewModel\\IMainWindow_ViewModel.cs",
+              "RelativeToolTip": "POS_Domain\\Interfaces\\ViewModel\\IMainWindow_ViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Department.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Department.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\Department.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Department.xaml",
+              "RelativeToolTip": "POS\\View\\Department.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Payment.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Payment.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\Payment.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\Payment.xaml",
+              "RelativeToolTip": "POS\\View\\Payment.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ViewSubDepartment.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewSubDepartment.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\ViewSubDepartment.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewSubDepartment.xaml",
+              "RelativeToolTip": "POS\\View\\ViewSubDepartment.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "PaymentType.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\PaymentType.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\PaymentType.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\PaymentType.xaml",
+              "RelativeToolTip": "POS\\View\\PaymentType.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ViewMainDep.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewMainDep.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\ViewMainDep.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewMainDep.xaml",
+              "RelativeToolTip": "POS\\View\\ViewMainDep.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ViewPaymentReport.xaml",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewPaymentReport.xaml",
+              "RelativeDocumentMoniker": "POS\\View\\ViewPaymentReport.xaml",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\ViewPaymentReport.xaml",
+              "RelativeToolTip": "POS\\View\\ViewPaymentReport.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-07-30T07:58:05.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "SalesOverView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\SalesOverView.xaml.cs",
+              "RelativeDocumentMoniker": "POS\\View\\SalesOverView.xaml.cs",
+              "ToolTip": "C:\\Users\\k.tharsika\\source\\repos\\TrainingProjects\\POS_System\\POS_System\\POS\\View\\SalesOverView.xaml.cs",
+              "RelativeToolTip": "POS\\View\\SalesOverView.xaml.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAABiPQAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-30T07:58:05.151Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

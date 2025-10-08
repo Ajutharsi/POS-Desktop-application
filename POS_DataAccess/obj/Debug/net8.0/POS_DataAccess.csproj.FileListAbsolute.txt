@@ -1,0 +1,36 @@
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.deps.json
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.AssemblyInfo.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\refint\POS_DataAccess.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\ref\POS_DataAccess.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.deps.json
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.AssemblyInfo.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\refint\POS_DataAccess.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\ref\POS_DataAccess.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.deps.json
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\bin\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.csproj.AssemblyReference.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.AssemblyInfoInputs.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.AssemblyInfo.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\refint\POS_DataAccess.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_DataAccess\obj\Debug\net8.0\ref\POS_DataAccess.dll

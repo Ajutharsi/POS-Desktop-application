@@ -1,0 +1,64 @@
+﻿<Window x:Class="POS.View.AddQuantity"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:font ="http://schemas.fontawesome.com/icons/"
+        xmlns:local="clr-namespace:POS.View" WindowStyle="None"
+        mc:Ignorable="d" Background="Transparent" WindowState="Maximized"
+        Title="AddQuantity" >
+    <Border Background="#aaffffff">
+        <Border Background="LightSkyBlue"  Width="400" Height="300" CornerRadius="20" >
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="100"/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/> 
+                </Grid.RowDefinitions>
+
+
+                <Grid Grid.Row="0">
+                    <TextBlock Text="Add Quantity"
+                               Foreground="White" HorizontalAlignment="Center"
+                               VerticalAlignment="Center" FontSize="30" FontWeight="SemiBold"/>
+
+                    <Button Width="40" Height="40" Background="Transparent" BorderBrush="Transparent"
+                            Foreground="Red" font:Awesome.Content="Solid_Times" VerticalAlignment="Top"
+                            HorizontalAlignment="Right" FontSize="30"  Command="{Binding CloseCommand}"/>
+                </Grid>
+
+                <Grid Grid.Row="1">
+                    <StackPanel Orientation="Vertical">
+                        <TextBlock Text="Item Name : " Foreground="White"
+                                   FontSize="18" FontWeight="SemiBold"
+                                   Margin="30 00 00 00"/>
+                        <TextBlock Text="{Binding ItemName ,Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"  FontSize="18" Foreground="White"
+                                   FontWeight="SemiBold"
+                                    Margin="50 00 00 00"/>
+                    </StackPanel>
+                </Grid>         
+
+                <Grid Grid.Row="2">
+                    <StackPanel Orientation="Vertical">
+                        <TextBlock Text="Quantity: " Foreground="White"
+               FontSize="18" FontWeight="SemiBold"
+               Margin="30 00 00 00"/>
+                        <TextBox Text="{Binding Quantity ,Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}"  FontSize="18" MaxLength="5"
+                                 Width="150" Height="30"
+                                 Foreground="Black"
+               FontWeight="SemiBold"
+                Margin="00 10 140 00"/>
+                    </StackPanel>
+                </Grid>
+
+                <Grid Grid.Row="3">
+                    <Button Width="100" Height="40"
+                            Background="Transparent" BorderBrush="White"
+                            BorderThickness="2" Foreground="Wheat"
+                            Content="ADD" Command="{Binding QuantityAddCommand}"/>
+                </Grid>
+            </Grid>
+        </Border>
+    </Border>
+</Window>

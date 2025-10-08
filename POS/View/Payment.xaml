@@ -1,0 +1,115 @@
+﻿<UserControl x:Class="POS.View.Payment"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+               xmlns:font="http://schemas.fontawesome.com/icons/"
+             xmlns:local="clr-namespace:POS.View"
+             mc:Ignorable="d" 
+             d:DesignHeight="{Binding Height, Source={x:Static SystemParameters.WorkArea}}" d:DesignWidth="{Binding Width, Source={x:Static SystemParameters.WorkArea}}" Background="AliceBlue">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition />
+
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <TextBlock Grid.Row="0" Text="Payments" FontSize="40" Margin="00 20 00 00"
+           FontFamily="times new roman"
+           Foreground="Blue"  HorizontalAlignment="Center"/>
+
+           
+        </Grid>
+
+        <Grid Grid.Row="1">
+            <DataGrid  Grid.Row="2"  AutoGenerateColumns="False"  Margin="00 50 00 00" CanUserResizeColumns="False"
+              CanUserAddRows="False" CanUserReorderColumns="False" Height="520"
+               ItemsSource="{Binding Datas}"  
+           >
+
+                <DataGrid.Columns>
+                    <DataGridTemplateColumn Header="Item Id " Width="80">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding ItemId }" 
+                                 HorizontalAlignment="Center"
+                                 VerticalAlignment="Center"  Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTemplateColumn Header="ItemName" Width="1*">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding ItemName}" HorizontalAlignment="Center" 
+                  VerticalAlignment="Center"  Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTemplateColumn Header="Barcode Number" Width="150">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding Barcode}" HorizontalAlignment="Center" 
+    VerticalAlignment="Center"  Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTemplateColumn Header="Sold Quantity" Width="100">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding SoldQty }" HorizontalAlignment="Center" 
+                                 VerticalAlignment="Center"   Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+
+
+                    <DataGridTemplateColumn Header="Total" Width="200">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding  Totalsales}" HorizontalAlignment="Center" 
+                  VerticalAlignment="Center"  Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTemplateColumn Header="Sales Id " Width="100">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding  SalesId}" HorizontalAlignment="Center" 
+                  VerticalAlignment="Center"  Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+                    <DataGridTemplateColumn Header="Paid By" Width="100">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding  PaymentType}" HorizontalAlignment="Center" 
+                                            VerticalAlignment="Center"  Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                    <DataGridTemplateColumn Header="Sales Date" Width="150">
+                        <DataGridTemplateColumn.CellTemplate >
+                            <DataTemplate>
+                                <TextBlock Text="{Binding  SalesDate}" HorizontalAlignment="Center" 
+                        VerticalAlignment="Center"  Foreground="#0F0766"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+
+
+
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+
+
+    </Grid>
+</UserControl>

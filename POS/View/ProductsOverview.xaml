@@ -1,0 +1,122 @@
+﻿<UserControl x:Class="POS.View.ProductsOverview"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:lvc="clr-namespace:LiveCharts.Wpf;assembly=LiveCharts.Wpf"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:POS.View"
+             mc:Ignorable="d" 
+                   d:DesignHeight="450" d:DesignWidth="800">
+    <!--<Grid Background="AliceBlue">
+        <lvc:CartesianChart Grid.Row="1" >
+            <lvc:CartesianChart.Series>
+                <lvc:ColumnSeries 
+                               Values="{Binding Results}"
+                               Configuration="{Binding Mapper}"/>
+            </lvc:CartesianChart.Series>
+            <lvc:CartesianChart.AxisX>
+                <lvc:Axis LabelsRotation="-20" Labels="{Binding Labels}" DisableAnimations="True">
+                    <lvc:Axis.Separator>
+                        <lvc:Separator Step="1"></lvc:Separator>
+                    </lvc:Axis.Separator>
+                </lvc:Axis>
+            </lvc:CartesianChart.AxisX>
+           
+        </lvc:CartesianChart>
+    </Grid>
+</UserControl>-->
+    <Grid Background="AliceBlue">
+        <lvc:CartesianChart  Height="300">
+            <lvc:CartesianChart.Series>
+                <lvc:ColumnSeries Title="Products" 
+                               Values="{Binding Results}"
+                               Configuration="{Binding Mapper}"/>
+            </lvc:CartesianChart.Series>
+            <lvc:CartesianChart.AxisX>
+                <lvc:Axis LabelsRotation="-20" Labels="{Binding Labels}" DisableAnimations="True">
+                    <lvc:Axis.Separator>
+                        <lvc:Separator Step="1"></lvc:Separator>
+                    </lvc:Axis.Separator>
+                </lvc:Axis>
+            </lvc:CartesianChart.AxisX>
+            <lvc:CartesianChart.AxisY>
+                <lvc:Axis LabelFormatter="{Binding MillionFormatter}"></lvc:Axis>
+            </lvc:CartesianChart.AxisY>
+        </lvc:CartesianChart>
+    </Grid>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--<Border Background="#F8F8F8" Margin="50,10,50,0" >
+
+            <lvc:CartesianChart Series="{Binding Collection}"
+          LegendLocation="Right"
+          Height="300"
+          Width="1480" 
+          HorizontalAlignment="Left" 
+          Margin="20,20,0,0" VerticalAlignment="Top">
+
+                <lvc:CartesianChart.AxisY>
+                    <lvc:Axis Title="Sales"  FontSize="16" FontWeight="Bold" />
+                    <lvc:Axis >
+                        <lvc:Axis.Separator>
+                            <lvc:Separator StrokeThickness="1" Step="1"  
+                               IsEnabled="False"/>
+                        </lvc:Axis.Separator>
+                    </lvc:Axis>
+                </lvc:CartesianChart.AxisY>
+                <lvc:CartesianChart.AxisX>
+                    <lvc:Axis Title="{Binding Axis_X}" 
+                  FontSize="16" FontWeight="Bold"  
+                Labels="{Binding DatasCollection,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"/>
+                </lvc:CartesianChart.AxisX>
+            </lvc:CartesianChart>-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--<livechart:CartesianChart  Series="{Binding Collection}"
+                          LegendLocation="Top"  
+                          Height="400" Margin="0,0,0,0">
+
+                <livechart:CartesianChart.AxisX>
+                    <livechart:Axis Title="Products" LabelsRotation="0"  
+                       FontSize="12" FontWeight="Bold" 
+                                
+                    Labels="{Binding DatasCollection}" 
+                 Separator="{x:Static livechart:DefaultAxes.CleanSeparator}" />
+                </livechart:CartesianChart.AxisX>
+                <livechart:CartesianChart.AxisY>
+                    <livechart:Axis Title="Quanity"  FontSize="16" FontWeight="Bold" />
+                </livechart:CartesianChart.AxisY>
+            </livechart:CartesianChart>-->
+    <!--</Border>
+
+
+
+    </Grid>-->
+</UserControl>

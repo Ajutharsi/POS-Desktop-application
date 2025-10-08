@@ -1,0 +1,74 @@
+﻿<Window x:Class="POS.View.Login"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:font  ="http://schemas.fontawesome.com/icons/" 
+        xmlns:local="clr-namespace:POS.View"
+        mc:Ignorable="d"
+        Title="Login" Height="400" Width="400" WindowStyle="None" WindowStartupLocation="CenterScreen" AllowsTransparency="true">
+    <Grid  Background="LightSkyBlue" >
+
+
+        <Button Width="40" Height="40" Background="Transparent" BorderBrush="Transparent"
+                            Foreground="Red" font:Awesome.Content="Solid_Times" VerticalAlignment="Top"
+                            HorizontalAlignment="Right" FontSize="30"  Command="{Binding CloseCommand}"/>
+
+        <!--<Button font:Awesome.Content="Solid_SignOutAlt" HorizontalAlignment="Right" Width="25"  Height="25" Foreground="#258BEF" Background="DodgerBlue" 
+      FontWeight="Bold"  Command="{Binding ExittCommand}"  ToolTip="EXIT" Margin="370 10 0 300"   />-->
+
+
+        <Border Width="350" Height="300" Background="white" CornerRadius="50">
+
+            <Grid Width="350" Height="300">       
+                
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="50" />
+                        <RowDefinition Height="60"/>
+                        <RowDefinition Height="60"/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="Login Here..." 
+                               Grid.Column="0" HorizontalAlignment="Center"
+                               FontSize="30" FontFamily="times new roman"
+                               Foreground="Blue"
+                               FontWeight="SemiBold"
+                               Margin="00 10 00 00"/>
+
+                    <StackPanel Grid.Row="1" Orientation="Horizontal" >
+                        <TextBlock Text="User Name" 
+                                   FontSize="20" FontFamily="times new roman"
+                                   Margin="20 20 00 00"/>
+
+                        <TextBox Width="200" Height="30" Text="{Binding UserName , Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                 FontSize="20" FontFamily="times new roman"
+                                 Margin="20 10 00 00"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="2" Orientation="Horizontal" >
+                        <TextBlock Text="Password" 
+                                   FontSize="20" FontFamily="times new roman"
+                                   Margin="20 20 00 00"/>
+
+                        <PasswordBox Width="200" Height="30" x:Name="Password"
+                                 FontSize="20" FontFamily="times new roman"
+                                 Margin="30 10 00 00"/>
+                    </StackPanel>
+
+                    <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Center" >
+                        <Button   Content="Login"  Width="100" Height="40" 
+                                 CommandParameter="{Binding ElementName=Password}"
+                                 Command="{Binding LoginCommand}"
+                                   FontSize="20" FontFamily="times new roman"
+                                   Margin="20 00 00 00" Foreground="Blue" Background="AliceBlue"  />                       
+                    </StackPanel>
+
+                   
+                      
+                </Grid>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,51 @@
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.deps.json
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_DataAccess.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Domain.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Domain.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.AssemblyInfo.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.CopyComplete
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\refint\POS_Application.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS_Application\obj\Debug\net8.0\ref\POS_Application.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.deps.json
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_DataAccess.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Domain.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Domain.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.AssemblyInfo.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.CopyComplete
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\refint\POS_Application.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS_Application\obj\Debug\net8.0\ref\POS_Application.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.deps.json
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Application.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_DataAccess.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Domain.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_Domain.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\bin\Debug\net8.0\POS_DataAccess.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.AssemblyReference.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.AssemblyInfoInputs.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.AssemblyInfo.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.csproj.CoreCompileInputs.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Appl.EA7D300F.Up2Date
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\refint\POS_Application.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\POS_Application.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS_Application\obj\Debug\net8.0\ref\POS_Application.dll

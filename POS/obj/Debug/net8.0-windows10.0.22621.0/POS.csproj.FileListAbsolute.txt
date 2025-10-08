@@ -1,0 +1,330 @@
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.exe
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\View\report\Report1.rdlc
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.deps.json
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.runtimeconfig.json
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\CommunityToolkit.Mvvm.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Dapper.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\FontAwesome5.WPF.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\FontAwesome5.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\LiveCharts.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\LiveCharts.Wpf.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.Common.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.WinForms.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\System.Data.SqlClient.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Windows.SDK.NET.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\WinRT.Runtime.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Application.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_DataAccess.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Domain.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Application.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Domain.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddDepartment.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddProduct.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddQuantity.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Department.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Login.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\MainView.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Payment.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\PaymentType.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ProductsOverview.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Salesview.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewItem.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewMainDep.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewPaymentReport.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewProducts.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewStock.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewSubDepartment.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\App.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_Content.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_MarkupCompile.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_MarkupCompile.lref
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddDepartment.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddProduct.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddQuantity.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Department.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Login.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\MainView.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Payment.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\PaymentType.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ProductsOverview.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Salesview.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewItem.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewMainDep.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewPaymentReport.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewProducts.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewStock.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewSubDepartment.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.g.resources
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.AssemblyInfo.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.CopyComplete
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\refint\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.genruntimeconfig.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\ref\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\SalesOverView.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\SalesOverView.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.exe
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\View\report\Report1.rdlc
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.deps.json
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.runtimeconfig.json
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\CommunityToolkit.Mvvm.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Dapper.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\FontAwesome5.WPF.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\FontAwesome5.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\LiveCharts.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\LiveCharts.Wpf.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.Common.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.WinForms.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\System.Data.SqlClient.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Windows.SDK.NET.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\WinRT.Runtime.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Application.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_DataAccess.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Domain.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Application.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Domain.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddDepartment.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddProduct.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddQuantity.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Department.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Login.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\MainView.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Payment.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\PaymentType.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ProductsOverview.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\SalesOverView.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Salesview.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewItem.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewMainDep.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewPaymentReport.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewProducts.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewStock.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewSubDepartment.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\App.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_Content.g.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_MarkupCompile.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_MarkupCompile.lref
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddDepartment.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddProduct.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddQuantity.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Department.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Login.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\MainView.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Payment.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\PaymentType.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ProductsOverview.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\SalesOverView.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Salesview.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewItem.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewMainDep.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewPaymentReport.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewProducts.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewStock.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewSubDepartment.baml
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.g.resources
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.AssemblyInfo.cs
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.CopyComplete
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\refint\POS.dll
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.pdb
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.genruntimeconfig.cache
+C:\Users\User\Desktop\MY Training POS\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\ref\POS.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.exe
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\View\report\Report1.rdlc
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.deps.json
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.runtimeconfig.json
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\CommunityToolkit.Mvvm.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Dapper.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\FontAwesome5.WPF.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\FontAwesome5.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\LiveCharts.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\LiveCharts.Wpf.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.CodeAnalysis.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.Common.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.ReportViewer.WinForms.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\System.Data.SqlClient.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-arm64\native\sni.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-x64\native\sni.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win-x86\native\sni.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\Microsoft.Windows.SDK.NET.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\WinRT.Runtime.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Application.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_DataAccess.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Domain.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Application.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_Domain.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\bin\Debug\net8.0-windows10.0.22621.0\POS_DataAccess.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.AssemblyReference.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddDepartment.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddProduct.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddQuantity.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Department.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Login.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\MainView.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Payment.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\PaymentType.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ProductsOverview.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\SalesOverView.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Salesview.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewItem.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewMainDep.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewPaymentReport.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewProducts.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewStock.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewSubDepartment.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\App.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_Content.g.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_MarkupCompile.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS_MarkupCompile.lref
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddDepartment.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddProduct.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\AddQuantity.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Department.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Login.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\MainView.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Payment.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\PaymentType.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ProductsOverview.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\SalesOverView.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\Salesview.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewItem.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewMainDep.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewPaymentReport.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewProducts.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewStock.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\View\ViewSubDepartment.baml
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.g.resources
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.AssemblyInfoInputs.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.AssemblyInfo.cs
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.CoreCompileInputs.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.csproj.Up2Date
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\refint\POS.dll
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.pdb
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\POS.genruntimeconfig.cache
+C:\Users\k.tharsika\source\repos\TrainingProjects\POS_System\POS_System\POS\obj\Debug\net8.0-windows10.0.22621.0\ref\POS.dll

@@ -1,0 +1,524 @@
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\oyslans\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\oyslans\Desktop\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\User\Desktop\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\User\Desktop\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.g.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.baml
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\AddMainDep.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\AddMainDep.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Department.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Department.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.baml
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.g.cs
+C:\Users\User\Desktop\New folder\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Department.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Department.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.baml
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.g.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Department.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Department.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.baml
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Department.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\User\Desktop\New\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Department.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.baml
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\User\Desktop\New\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Department.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Department.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.baml
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.exe
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.deps.json
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.runtimeconfig.json
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\CommunityToolkit.Mvvm.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Dapper.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.WPF.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\FontAwesome5.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\System.Data.SqlClient.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Application.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_Domain.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\POS_DataAccess.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Department.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Login.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS_MarkupCompile.lref
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddDepartment.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddProduct.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\AddQuantity.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Department.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Login.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\MainView.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Payment.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\PaymentType.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\Salesview.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewProducts.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewStock.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\ViewSubDepartment.baml
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.g.resources
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.AssemblyInfo.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.csproj.CopyComplete
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\refint\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.pdb
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\POS.genruntimeconfig.cache
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\ref\POS.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.ReportViewer.Common.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\Microsoft.ReportViewer.WinForms.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\cs\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\de\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\es\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\fr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\it\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\ja\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\ko\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\pl\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\pt-BR\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\ru\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\tr\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\zh-Hans\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\bin\Debug\net6.0-windows\zh-Hant\Microsoft.CodeAnalysis.VisualBasic.resources.dll
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\report\ViewItem.g.cs
+C:\Users\User\Desktop\final\POS_System\POS_System\POS\obj\Debug\net6.0-windows\View\report\ViewItem.baml

@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="View\AddDepartment.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\AddProduct.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\AddQuantity.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\Department.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\Login.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\MainView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\Payment.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\PaymentType.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\ProductsOverview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\SalesOverView.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\Salesview.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\ViewItem.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\ViewMainDep.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\ViewPaymentReport.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\ViewProducts.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\ViewStock.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="View\ViewSubDepartment.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="View\report\DataSet1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\AddDepartment.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\AddProduct.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\AddQuantity.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\Department.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\Login.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\MainView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\Payment.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\PaymentType.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\ProductsOverview.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\SalesOverView.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\Salesview.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\ViewItem.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\ViewMainDep.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\ViewPaymentReport.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\ViewProducts.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\ViewStock.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="View\ViewSubDepartment.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,117 @@
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll
+C:\Users\User\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\User\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.dll
+C:\Users\User\Desktop\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CopyComplete
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.dll
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.pdb
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CopyComplete
+C:\Users\oyslans\Desktop\New folder (2)\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.dll
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CopyComplete
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\New folder\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CopyComplete
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\New folder - Copy\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CopyComplete
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\Final_Tharshi\tharsh new project\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll
+C:\Users\User\Desktop\New\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\User\Desktop\New\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\New\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\New\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.dll
+C:\Users\User\Desktop\New\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.pdb
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CopyComplete
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\User\Desktop\New\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.deps.json
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\bin\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\bin\Debug\net6.0\POS_DataAccess.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.AssemblyReference.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfoInputs.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.AssemblyInfo.cs
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CoreCompileInputs.cache
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.csproj.CopyComplete
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\refint\POS_Domain.dll
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\POS_Domain.pdb
+C:\Users\oyslans\Desktop\NEWTHAYA\POS_System\POS_System\POS_Domain\obj\Debug\net6.0\ref\POS_Domain.dll

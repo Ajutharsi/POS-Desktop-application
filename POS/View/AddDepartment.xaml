@@ -1,0 +1,387 @@
+﻿<Window x:Class="POS.View.AddDepartment"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+         xmlns:font ="http://schemas.fontawesome.com/icons/"
+          xmlns:fa5="http://schemas.fontawesome.com/icons/"
+        xmlns:local="clr-namespace:POS.View"
+        mc:Ignorable="d"
+        Title="AddDepartment" WindowState="Maximized"
+        Background="Transparent" AllowsTransparency="True" WindowStartupLocation="CenterScreen" 
+        WindowStyle="None" >
+
+
+    <Border Background="#aaffffff" >
+        <Grid  Width="900" Height="650" Background="AliceBlue" Margin="00 20 00 00">
+
+            <Grid.Effect>
+                <DropShadowEffect BlurRadius="20" Color="#227EB8"  >
+                </DropShadowEffect>
+            </Grid.Effect>
+            <Border Background="#F9F9F9" CornerRadius="25"  >
+                <Grid>
+                    <StackPanel Orientation="Horizontal" >
+                        <StackPanel Orientation="Vertical" IsEnabled="{Binding MainStackpanel,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}" >
+                            <TextBlock Text=" Create New Department" FontSize="30" FontFamily="times new roman" />
+                            <Border Height="83" Width="300" Background="#EEEEEE"  CornerRadius="10" Margin="30 10 00 00">
+                                <StackPanel Orientation="Vertical">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Department Name" FontSize="18" FontFamily="times new roman" Margin="10 10 00 00" />
+                                        <TextBlock Text=" *" Foreground="Red" FontSize="18" FontFamily="times new roman" Margin="10 13 00 00"  />
+
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBox  Width="280" Text="{Binding DepartmentName, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}" Padding="10 2" FontSize="18" FontFamily="times new roman" Margin="10"   Height="30" MaxLength="10" />
+                                   
+                                    </StackPanel>
+
+                                </StackPanel>
+                            </Border>
+
+
+
+
+
+
+                            <Border Height="83" Width="300" Background="#EEEEEE" Margin="30 10 00 00" CornerRadius="10">
+                                <StackPanel Orientation="Vertical">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Required Margin (%)" FontSize="18" FontFamily="times new roman" Margin="10 10 00 00"/>
+                                        <TextBlock Text=" *" Foreground="Red" FontSize="18" FontFamily="times new roman" Margin="10 13 00 00"/>
+
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBox Text="{Binding Margin , Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}" Width="280"  Padding="10 2" FontSize="18" FontFamily="times new roman" Margin="10"   Height="30"  MaxLength="2"/>
+
+                                    </StackPanel>
+
+                                </StackPanel>
+                            </Border>
+
+                            <Border Height="83" Width="300" Background="#EEEEEE" Margin="30 10 00 00" CornerRadius="10">
+                                <StackPanel Orientation="Vertical">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Status" FontSize="18" FontFamily="times new roman" Margin="10 10 00 00"/>
+                                        <TextBlock Text=" *" Foreground="Red" FontSize="18" FontFamily="times new roman" Margin="10 13 00 00"/>
+
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <CheckBox 
+                                            IsChecked="{Binding  DepartmentStatus ,Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}"
+                                            Content="Active" Margin="20 10 20 00" FontFamily="times new roman" FontSize="20"/>
+
+                                    </StackPanel>
+
+                                </StackPanel>
+                            </Border>
+
+
+                          
+
+                        </StackPanel>
+
+                        <StackPanel Orientation="Vertical" >
+
+
+                            <Border Height="83" Width="300"   IsEnabled="{Binding IsEnableSubDep, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                    Background="#EEEEEE" VerticalAlignment="Top" Margin="-230 55 00 00" CornerRadius="10">
+                                <StackPanel Orientation="Vertical">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Sub Department Name" FontSize="18" FontFamily="times new roman" Margin="10 10 00 00"/>
+                                        <TextBlock Text=" *" Foreground="Red" FontSize="18" FontFamily="times new roman" Margin="10 13 00 00"/>
+
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                      
+                                        <TextBox  Width="280" x:Name="subdepartment"
+                                                  Text="{Binding  Sup_Name, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}" Padding="10 2" FontSize="18" FontFamily="times new roman" Margin="10"   Height="30" MaxLength="10"/>
+
+                                    </StackPanel>
+
+
+                                </StackPanel>
+
+                            </Border>
+                            <Button IsEnabled="{Binding IsEnableNewButton , Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                    Margin="00 -40 210 00" VerticalAlignment="Top" 
+                                    Visibility="{Binding HideNewButton, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                                    
+                                    HorizontalAlignment="Right" Command="{Binding NewCommand}"  
+                                    Height="30" Width="30" fa5:Awesome.Content="Solid_Plus" FontSize="25" 
+                                    Foreground="Green" />
+
+                            <Button  Margin="00 -40 170 00" VerticalAlignment="Top" 
+                                  HorizontalAlignment="Right"  Command="{Binding SubDepEnableCommand}"
+                                     IsEnabled="{Binding IsEnableSaveButton ,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                     Height="30" Width="30" fa5:Awesome.Content="Solid_Save" FontSize="25"
+                                     Foreground="Green" />
+                            
+                            <Button  Margin="00 -40 130 00" VerticalAlignment="Top" Visibility="{Binding HideDelete,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                    HorizontalAlignment="Right"  Command="{Binding  DeleteCommand}"
+                                    IsEnabled="{Binding IsEnableSaveButton ,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                    Height="30" Width="30" fa5:Awesome.Content="Solid_WindowClose" FontSize="25"
+                                    Foreground="Red" />
+
+
+                            <Border Height="83" Width="300" Background="#EEEEEE"  
+                                     IsEnabled="{Binding IsEnableSubDep, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                    Margin="-230 10 00 00" CornerRadius="10">
+                                <StackPanel Orientation="Vertical">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="Status" FontSize="18" FontFamily="times new roman" Margin="10 10 00 00"/>
+                                        <TextBlock Text=" *" Foreground="Red" FontSize="18" FontFamily="times new roman" Margin="10 13 00 00"/>
+
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <CheckBox  IsChecked="{Binding  CustomVat ,Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}" Content="Custom VAT" Margin="20 10 20 00" FontFamily="times new roman" FontSize="20"/>
+
+                                    </StackPanel>
+
+                                </StackPanel>
+                            </Border>
+
+
+                            <Border Height="83" Width="300" Background="#EEEEEE" 
+                                     IsEnabled="{Binding IsEnableSubDep, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                    Margin="-230 10 00 00" CornerRadius="10">
+                                <StackPanel Orientation="Vertical">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="VAT Percentage" FontSize="18" FontFamily="times new roman" Margin="10 10 00 00"/>
+                                        <TextBlock Text=" *" Foreground="Red" FontSize="18" FontFamily="times new roman" Margin="10 13 00 00"/>
+
+                                    </StackPanel>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBox Width="280" Text="{Binding  SubVatPercentage, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}" Padding="10 2" FontSize="18" FontFamily="times new roman" Margin="10"   Height="30" MaxLength="2"/>
+                                        <!--<Button Command="{Binding cmdopenDepartment}" Height="30" Width="30" fa5:Awesome.Content="Solid_PlusCircle" FontSize="25" Foreground="Green"/>-->
+
+                                    </StackPanel>
+
+                                </StackPanel>
+                            </Border>
+
+
+
+
+
+
+
+
+
+
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Top" Background="#606060"   IsEnabled="{Binding Substackpanelhide,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                        Height="30" Margin="20 10 10 00">
+                                <TextBlock Text="Sub Department" FontSize="15" VerticalAlignment="Center" FontFamily="times new roman" Foreground="white" Width="150"  Margin="10 00 00 00"  />
+                                <TextBlock Text="Cus VAT" FontSize="15" VerticalAlignment="Center" FontFamily="times new roman" Foreground="white"  Width="100"  Margin="10 0 0 0"/>
+                                <TextBlock Text="VAT(%)" FontSize="15" VerticalAlignment="Center" FontFamily="times new roman" Foreground="white"  Width="100"  Margin="10 0 0 0"/>
+                                <TextBlock Text="Edit" FontSize="15" VerticalAlignment="Center" FontFamily="times new roman" Foreground="white" Width="90"   />
+                                <TextBlock Text="Delete" FontSize="15" VerticalAlignment="Center" FontFamily="times new roman" Foreground="white"  Width="70"  />
+                            </StackPanel>
+
+                            <StackPanel >
+                                <ListView Height="200" x:Name="Purchesed"  IsEnabled="{Binding IsEnableList, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                          ItemsSource="{Binding   ViewListView }" Width="auto "
+                          Margin="20 00 10 10" Background="LightGray"  BorderBrush="Transparent">
+
+                                    <ListView.ItemTemplate>
+                                        <DataTemplate>
+                                            <Grid  MaxHeight="300">
+                                                <StackPanel Orientation="Horizontal" Margin="10"  >
+                                                    <TextBlock Text="{Binding SupDepartment, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" TextWrapping="Wrap" Width="125" Foreground="Black" FontSize="17" FontFamily="times new roman" />
+                                                    <TextBlock Padding="30 0 0 0" Text="{Binding SubDepStatus, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Width="130" Foreground="Black" FontSize="17" FontFamily="times new roman"/>
+                                                    <TextBlock Padding="30 0 0 0" Text="{Binding VatPercentage, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Width="100" Foreground="Black" FontSize="17" FontFamily="times new roman"/>
+
+                                                    <Button Margin="00 00 00 00"  Command="{Binding RelativeSource={RelativeSource FindAncestor,
+                                    AncestorType={x:Type ListView}}, Path=DataContext.EditCommand}" CommandParameter="{Binding}"  Padding="10 0 0 0" fa5:Awesome.Content="Solid_Edit" FontFamily="times new roman" 
+                                                            BorderBrush="Transparent" Background="Transparent" Foreground="Blue" FontSize="17"/>
+
+                                                    <Button Margin="70 00 00 00"  Command="{Binding RelativeSource={RelativeSource FindAncestor,
+                                    AncestorType={x:Type ListView}}, Path=DataContext.DeleteListCommand}" CommandParameter="{Binding}" Padding="10 0 0 0" fa5:Awesome.Content="Solid_WindowClose" FontFamily="times new roman"
+                                                            BorderBrush="Transparent" Background="Transparent" Foreground="IndianRed" FontSize="17"/>
+
+                                                </StackPanel>
+
+
+
+                                            </Grid>
+
+                                        </DataTemplate>
+                                    </ListView.ItemTemplate>
+                                </ListView>
+
+
+                            </StackPanel>
+
+                            <StackPanel >
+                                <Button  Margin="10" Command="{Binding  AddCommand}" IsEnabled="{Binding ISOKButton ,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"
+                                         Width="100" Height="30"  FontSize="25"
+                                         Foreground="Green" FontFamily="times new roman "    
+                                         Content="{Binding ButtonName ,  Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                            </StackPanel>
+
+
+
+
+
+
+
+
+
+
+
+
+
+                        </StackPanel>
+                        <Button Width="40" Height="40" Background="Transparent" BorderBrush="Transparent"
+        Foreground="Red" fa5:Awesome.Content="Solid_Times" FontSize="30"  Command="{Binding CloseCommand}" Margin="-50 00 00 00" VerticalAlignment="top">
+                           
+                        </Button>
+
+                        <!--<Button Command="{Binding Close}" Margin="-40 00 00 00"  Height="30" Width="30" fa5:Awesome.Content="Solid_WindowClose" FontSize="25" Foreground="IndianRed" VerticalAlignment="Top"/>-->
+
+
+
+
+
+
+                    </StackPanel>
+
+
+
+
+
+
+
+
+                </Grid>
+
+
+
+
+
+
+            </Border>
+        </Grid>
+    </Border>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--<Grid>
+    
+
+            <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition/>
+            <RowDefinition Height="100"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <TextBlock Text="Create New Department" Foreground="Black"
+                       FontWeight="SemiBold" FontSize="25" HorizontalAlignment="Center" VerticalAlignment="Center"  
+                       Margin="10 10 00 00" />
+
+            <Button Width="40" Height="40" font:Awesome.Content="Solid_Times" Foreground="Red"
+                    Background="Transparent" FontSize="25" HorizontalAlignment="Right" VerticalAlignment="Top"
+                    BorderBrush="Transparent" Command="{Binding CloseCommand}"/>
+        </Grid>
+
+        <Grid Grid.Row="1">
+            <StackPanel Orientation="Vertical">
+                <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Main Department : " Foreground="Black" Margin="20 20 00 00"  FontSize="18"/>
+                    <TextBox Text="{Binding  DepartmentName ,Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}" 
+                          Width="200" Height="30" Margin="20 20 00 00" Background="AliceBlue"/>
+                </StackPanel>
+                <Grid>
+                    <StackPanel Orientation="Vertical" Visibility="{Binding VisibleMessage ,Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}">
+                    <TextBlock Text="Do You want to create Sub Department ? " 
+                               Margin="20 20 00 00" 
+                               FontSize="15" />
+                        <StackPanel Orientation="Horizontal" Margin="30 10 00 00">
+                            <RadioButton Content="No" IsChecked="True"/>
+                            <RadioButton Content="Yes" Margin="10 00 00 00"
+                                         IsChecked="{Binding RadioButtonYesorNo  ,Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}" />
+                    
+                        </StackPanel>
+                    </StackPanel>
+                </Grid>
+                <Grid Margin="-07 20 00 00" Visibility="{Binding VisibleSubDep , Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}">
+                    <TextBlock Margin="20 00 00 00" Text=" Sub DepartmentName : " 
+                               Foreground="Black" 
+                               FontSize="18"/>
+                    <TextBox   Width="200" Height="30" Text="{Binding SubDep , Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="134 00 00 00" Background="AliceBlue"/>
+                </Grid>
+
+            </StackPanel>
+        </Grid>
+
+            <Grid Grid.Row="2">
+                <Button  Width="80" Height="30" Background="AliceBlue"  Foreground="Green"    
+                    FontWeight="Bold" FontSize="20" Command="{Binding AddCommand}"             Content="{Binding ButtonName ,  Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+              
+
+            </Grid>
+        
+
+
+
+    </Grid>-->
+
+
+
+
+
+
+
+
+
+    <!--<Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/> 
+        </Grid.ColumnDefinitions>
+        <TextBlock Text="Create New Department" Foreground="Black" FontWeight="SemiBold" FontSize="20" Margin="10 10 00 00" />
+        <TextBlock Text="DepartmentName" Foreground="Black" Margin="20 50 30 20" FontSize="18"/>
+        <TextBox Text="{Binding  _DepartmentName ,Mode=TwoWay ,UpdateSourceTrigger=PropertyChanged}" Grid.Column="0"  Margin="-40 -230 00 00" Width="200" Height="30" Background="AliceBlue"/>
+
+        <TextBlock Grid.Column="1" Text=" Sub DepartmentName" Foreground="Black" Margin="20 50 30 20" FontSize="18"/>
+        <TextBox Grid.Column="1"  Margin="-40 -230 00 00" Width="200" Height="30" Background="AliceBlue"/>
+        <Button Content="Save" Width="80" Height="30"  Foreground="Green" Grid.Column="1"  Margin="100 350 00 00" FontWeight="Bold" FontSize="18" Command=""/>
+
+        <Button Width="40" Height="40" HorizontalAlignment="Right"  Grid.Column="1"
+          Command="{Binding CloseCommand}"
+      font:Awesome.Content="Solid_Times" Margin="10 -410 00 00"
+    Foreground="Red" FontSize="30" Background="Transparent" BorderBrush="Transparent"/>
+
+
+    </Grid>-->
+</Window>
